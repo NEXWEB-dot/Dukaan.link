@@ -2,15 +2,12 @@
 
 <!-- PROJECT SHIELDS -->
 [![License: MIT][license-shield]][license-url]
-[![Banao Express][hackathon-shield]][hackathon-url]
-[![No backend][nobackend-shield]][nobackend-url]
 [![Vanilla JS][js-shield]][js-url]
 
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/YOUR_USERNAME/dukan-link">
-    <img src="images/logo.png" alt="dukan.link logo" width="96" height="96">
+  <a href="https://dukaan-link.pages.dev/">
   </a>
 
   <h3 align="center">dukan.link</h3>
@@ -21,11 +18,11 @@
     <a href="#usage"><strong>Explore the walkthrough »</strong></a>
     <br />
     <br />
-    <a href="YOUR_LIVE_LINK">View Demo</a>
+    <a href="https://dukaan-link.pages.dev/">View Demo</a>
     &middot;
-    <a href="https://github.com/YOUR_USERNAME/dukan-link/issues/new?labels=bug">Report Bug</a>
+    <a href="https://github.com/NEXWEB-dot/Dukaan.link/issues/new?labels=bug">Report Bug</a>
     &middot;
-    <a href="https://github.com/YOUR_USERNAME/dukan-link/issues/new?labels=enhancement">Request Feature</a>
+    <a href="https://github.com/NEXWEB-dot/Dukaan.link/issues/new?labels=enhancement">Request Feature</a>
   </p>
 </div>
 
@@ -61,7 +58,7 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![dukan.link screenshots][product-screenshot]](YOUR_LIVE_LINK)
+[![][]](https://dukaan-link.pages.dev/)
 
 Thousands of small sellers in Pakistan run their shops on Instagram and WhatsApp. Orders arrive as DMs, prices are repeated all day, photos are re-sent, and nothing is organised. Shopify and similar tools need a laptop, setup time, a payment gateway and fees, so sellers who live on their phones never make the switch.
 
@@ -92,8 +89,7 @@ There is no backend. The shop is packed into the link itself:
 1. Shop name, WhatsApp number, message template and products are serialised to JSON
 2. The JSON is compressed with the browser's built-in `CompressionStream` (deflate) and base64url encoded
 3. Small 96px product thumbnails can be included (first 8 products) so the shared page shows photos
-4. The result is placed in the URL hash: `https://your-site/#s=<payload>`
-5. Opening the link decodes the payload in the buyer's browser and renders the shop
+4. Opening the link decodes the payload in the buyer's browser and renders the shop
 
 Data decoded from a link is treated as untrusted: strings are length-limited, prices are clamped, only `data:image/jpeg;base64` thumbnails are accepted, and all text is HTML-escaped before rendering.
 
@@ -179,7 +175,7 @@ This is a hackathon build, so it is clear about what it does not do yet:
 - [ ] Easypaisa and JazzCash payment links
 - [ ] Urdu language support
 
-See the [open issues](https://github.com/YOUR_USERNAME/dukan-link/issues) for a full list of proposed features and known issues.
+See the [open issues](https://github.com/NEXWEB-dot/Dukaan.link/issues) for a full list of proposed features and known issues.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -208,16 +204,16 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Sha, [nexweb.pk](https://nexweb.pk)
+Sha, [Climbly](climbly.site.je)
 
-Project Link: [https://github.com/YOUR_USERNAME/dukan-link](https://github.com/YOUR_USERNAME/dukan-link)
+Project Link: [(https://dukaan-link.pages.dev/)]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* [Banao Express](https://banao.io) for the 72 hour hackathon
+* [Banao Express](https://banao.pk) for the 72 hour hackathon
 * [Best-README-Template](https://github.com/othneildrew/Best-README-Template) by Othneil Drew, the structure of this README
 * [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) (CC0), the sound effects in the intro video
 * [Lucide](https://lucide.dev) for the icon style
